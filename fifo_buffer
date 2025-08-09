@@ -46,7 +46,7 @@ output reg full,empty,data_out
     rd_ptr<=rd_ptr;
     end
     
-    if(wr_ptr==rd_ptr+1 && mem==8'b00000000)
+    if(wr_ptr==rd_ptr && mem==8'b00000000)
     begin
     empty=1;
     full=0;
